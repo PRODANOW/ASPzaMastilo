@@ -10,6 +10,7 @@
         public decimal Price {  get; set; }
         public int Date {  get; set; }
         public string ImageURL {  get; set; }
+
        
         public int CategoryID {  get; set; }
         public Category Categories { get; set; }

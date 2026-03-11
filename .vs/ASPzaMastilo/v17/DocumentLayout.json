@@ -55,8 +55,7 @@
               "RelativeToolTip": "Services\\ApplicationBuilderExtension (1).cs",
               "ViewState": "AgIAACEAAAAAAAAAAAAAAEEAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-24T12:35:52.791Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-24T12:35:52.791Z"
             },
             {
               "$type": "Document",
@@ -68,8 +67,7 @@
               "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "ViewState": "AgIAADYAAAAAAAAAAAAAAFAAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-23T10:51:24.048Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-23T10:51:24.048Z"
             },
             {
               "$type": "Document",
@@ -81,8 +79,7 @@
               "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
               "ViewState": "AgIAAD8AAAAAAAAAAADwv1oAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T10:09:39.118Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-23T10:09:39.118Z"
             },
             {
               "$type": "Document",
@@ -94,8 +91,7 @@
               "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
               "ViewState": "AgIAAGkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T10:09:36.634Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-23T10:09:36.634Z"
             }
           ]
         }

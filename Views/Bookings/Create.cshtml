@@ -17,20 +17,20 @@
                 <input asp-for="Notes" class="form-control" />
                 <span asp-validation-for="Notes" class="text-danger"></span>
             </div>
-            <div class="form-group">
-                <label asp-for="CilentID" class="control-label"></label>
-                <input asp-for="CilentID" class="form-control" />
+            @* <div class="form-group">
+                <label asp-for="ClientID" class="control-label"></label>
+                <input asp-for="ClientID" class="form-control" />
                 <span asp-validation-for="CilentID" class="text-danger"></span>
-            </div>
+            </div> *@
             <div class="form-group">
                 <label asp-for="TattooModelID" class="control-label"></label>
                 <select asp-for="TattooModelID" class ="form-control" asp-items="ViewBag.TattooModelID"></select>
             </div>
-            <div class="form-group">
+            @* <div class="form-group">
                 <label asp-for="TimeBooking" class="control-label"></label>
                 <input asp-for="TimeBooking" class="form-control" />
                 <span asp-validation-for="TimeBooking" class="text-danger"></span>
-            </div>
+            </div> *@
             <div class="form-group">
                 <label asp-for="CreateOn" class="control-label"></label>
                 <input asp-for="CreateOn" class="form-control" />

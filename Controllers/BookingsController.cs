@@ -6,16 +6,21 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using ASPzaMastilo.Data;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Identity;
 
 namespace ASPzaMastilo.Controllers
 {
+    [Authorize]
     public class BookingsController : Controller
     {
         private readonly ApplicationDbContext _context;
+        private readonly UserManager<Client> _userManager;
 
-        public BookingsController(ApplicationDbContext context)
+        public BookingsController(ApplicationDbContext context, UserManager<Client> userManager)
         {
             _context = context;
+            _userManager = userManager;
         }
 
         // GET: Bookings
@@ -47,7 +52,7 @@ namespace ASPzaMastilo.Controllers
         // GET: Bookings/Create
         public IActionResult Create()
         {
-            ViewData["TattooModelID"] = new SelectList(_context.TattooModels, "ID", "ID");
+            //ViewData["TattooModelID"] = new SelectList(_context.TattooModels, "ID", "ID");
             return View();
         }
 
@@ -58,9 +63,11 @@ namespace ASPzaMastilo.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create([Bind("ID,Notes,CilentID,TattooModelID,TimeBooking,CreateOn")] Booking booking)
         {
+            booking.TimeBooking=DateTime.Now;
+            booking.ClientID = _userManager.GetUserId(User);
             if (ModelState.IsValid)
             {
-                _context.Add(booking);
+                _context.Bookings.Add(booking);
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }

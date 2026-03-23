@@ -44,7 +44,7 @@ namespace ASPzaMastilo.Services
                 await roleManager.CreateAsync(new IdentityRole("Admin"));
                 await roleManager.CreateAsync(new IdentityRole("User"));
                 await roleManager.CreateAsync(new IdentityRole("Guest"));
-            }
+        }
 
             public static async Task SeedSuperAdminAsync(UserManager<Client> userManager)
             {
@@ -53,8 +53,8 @@ namespace ASPzaMastilo.Services
                 {
                     UserName = "superadmin",
                     Email = "superadmin@gmail.com",
-                    FirstName = "Tonya",
-                    LastName = "Belezireva",
+                    FirstName = "ivan",
+                    LastName = "ivanov",
                     PhoneNumber = "0899999999",
                     EmailConfirmed = true,
                     PhoneNumberConfirmed = true

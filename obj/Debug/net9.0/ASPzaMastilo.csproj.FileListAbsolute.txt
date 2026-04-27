@@ -440,4 +440,4 @@ C:\Users\1212-9\Desktop\Svetoslav12A\ASPzaMastilo\ASPzaMastilo\bin\Debug\net9.0\
 C:\Users\1212-9\Desktop\Svetoslav12A\ASPzaMastilo\ASPzaMastilo\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
 C:\Users\1212-9\Desktop\Svetoslav12A\ASPzaMastilo\ASPzaMastilo\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
 C:\Users\1212-9\Desktop\Svetoslav12A\ASPzaMastilo\ASPzaMastilo\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
-C:\Users\1212-9\Desktop\Svetoslav12A\ASPzaMastilo\ASPzaMastilo\obj\Debug\net9.0\compressed\hlby9amsuw-38w3y24hhn.gz
+C:\Users\1212-9\Desktop\Svetoslav12A\ASPzaMastilo\ASPzaMastilo\obj\Debug\net9.0\compressed\hlby9amsuw-ghs6xmkp18.gz

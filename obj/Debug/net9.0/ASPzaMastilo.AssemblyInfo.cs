@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ASPzaMastilo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e024dcd60bef87486b1c67e454272e6cda138446")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+68dc17c51297ebff7f691090d71419e8f755627b")]
 [assembly: System.Reflection.AssemblyProductAttribute("ASPzaMastilo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ASPzaMastilo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

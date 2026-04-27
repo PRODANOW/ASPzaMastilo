@@ -157,9 +157,6 @@ namespace ASPzaMastilo.Migrations
                     b.Property<int>("CategoryID")
                         .HasColumnType("int");
 
-                    b.Property<int>("Date")
-                        .HasColumnType("int");
-
                     b.Property<DateTime>("DateRegister")
                         .HasColumnType("datetime2");
 

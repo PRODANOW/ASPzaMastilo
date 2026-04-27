@@ -52,7 +52,8 @@ namespace ASPzaMastilo.Controllers
         // GET: Bookings/Create
         public IActionResult Create()
         {
-            //ViewData["TattooModelID"] = new SelectList(_context.TattooModels, "ID", "ID");
+            //!!
+            ViewData["TattooModelID"] = new SelectList(_context.TattooModels, "ID", "Name");
             return View();
         }
 

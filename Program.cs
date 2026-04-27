@@ -24,6 +24,7 @@ namespace ASPzaMastilo
             builder.Services.AddControllers(op => op.SuppressImplicitRequiredAttributeForNonNullableReferenceTypes = true);//
 
             var app = builder.Build();
+           
             app.PrepareDataBase().Wait();
 
             // Configure the HTTP request pipeline.

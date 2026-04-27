@@ -48,7 +48,8 @@ namespace ASPzaMastilo.Controllers
         // GET: TattooModels/Create
         public IActionResult Create()
         {
-            ViewData["CategoryID"] = new SelectList(_context.Categories, "CategoryID", "Name");
+            //!!
+            ViewData["CategoryID"] = new SelectList(_context.Categories, "CategoryID", "TattooModelID","Name" );
             return View();
         }
 
